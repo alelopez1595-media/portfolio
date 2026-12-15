@@ -189,13 +189,13 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
 <section class="band" id="showreels">
   <div class="wrap center">
     <h2><span lang="es">Un estilo para cada marca.</span><span lang="en">A style for every brand.</span></h2>
-    <p class="lead" style="margin-top:14px"><span lang="es">Cuatro estilos de showreel, en vertical y horizontal, y un showcase completo de mis proyectos. Todos editados y animados por mí.</span><span lang="en">Four showreel styles, in vertical and horizontal, plus a full showcase of my projects. All edited and animated by me.</span></p>
+    <p class="lead" style="margin-top:14px"><span lang="es">Cinco estilos de showreel, editados y animados por mí. Míralos en vertical o cámbialos a horizontal.</span><span lang="en">Five showreel styles, edited and animated by me. Watch them vertical or switch to horizontal.</span></p>
     <div class="tabs" role="tablist" id="tabs"></div>
     <div class="fmt" role="group" aria-label="Formato">
-      <button type="button" id="fmt-h" aria-pressed="true">16:9</button>
-      <button type="button" id="fmt-v" aria-pressed="false">9:16</button>
+      <button type="button" id="fmt-v" aria-pressed="true">9:16</button>
+      <button type="button" id="fmt-h" aria-pressed="false">16:9</button>
     </div>
-    <div class="player h" id="player"><video id="reelVid" muted loop playsinline controls preload="metadata"></video></div>
+    <div class="player v" id="player"><video id="reelVid" muted loop playsinline controls preload="metadata"></video></div>
     <div class="reel-desc" id="reelDesc" aria-live="polite"></div>
   </div>
 </section>
@@ -275,7 +275,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
   <div class="wrap">
     <span>© 2026 Alejandro López</span>
     <span lang="es">Edición de video · Reels · Anuncios · Motion graphics</span><span lang="en">Video editing · Reels · Ads · Motion graphics</span>
-    <p class="credits"><span lang="es">Música de los showreels</span><span lang="en">Showreel music</span> (<a href="https://freesound.org" target="_blank" rel="noopener">freesound.org</a>): <a href="https://freesound.org/people/Migfus20/sounds/567884" target="_blank" rel="noopener">“Epic Trap Loop”</a> <span lang="es">y</span><span lang="en">and</span> <a href="https://freesound.org/people/Migfus20/sounds/560738" target="_blank" rel="noopener">“Teaser Background Music”</a> – Migfus20 · <a href="https://freesound.org/people/YipYep/sounds/540388" target="_blank" rel="noopener">“Guitar &amp; Flute Trap Loop”</a> – YipYep · <a href="https://freesound.org/people/Johnnie_Holiday/sounds/704714" target="_blank" rel="noopener">“Drift Phonk Beat”</a> – Johnnie_Holiday · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. <a href="https://freesound.org/people/Infinita08/sounds/482012" target="_blank" rel="noopener">“hype”</a> – Infinita08 · CC0.</p>
+    <p class="credits"><span lang="es">Música de los showreels</span><span lang="en">Showreel music</span> (<a href="https://freesound.org" target="_blank" rel="noopener">freesound.org</a>): <a href="https://freesound.org/people/Migfus20/sounds/567884" target="_blank" rel="noopener">“Epic Trap Loop”</a> <span lang="es">y</span><span lang="en">and</span> <a href="https://freesound.org/people/Migfus20/sounds/560738" target="_blank" rel="noopener">“Teaser Background Music”</a> – Migfus20 · <a href="https://freesound.org/people/YipYep/sounds/540388" target="_blank" rel="noopener">“Guitar &amp; Flute Trap Loop”</a> – YipYep · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. <a href="https://freesound.org/people/Infinita08/sounds/482012" target="_blank" rel="noopener">“hype”</a> – Infinita08 <span lang="es">y</span><span lang="en">and</span> <a href="https://freesound.org/people/Seth_Makes_Sounds/sounds/704410" target="_blank" rel="noopener">“Phonk Song”</a> – Seth_Makes_Sounds · CC0.</p>
   </div>
 </footer>
 
@@ -291,20 +291,20 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
 
   /* showreels */
   const reels = [
-    {k:'a', es:['Kinetic UI','Interfaces que se transforman: un timeline, un botón de export y un chat que cuentan la historia de una edición.'], en:['Kinetic UI','Morphing interfaces: a timeline, an export button and a chat that tell the story of an edit.']},
-    {k:'b', es:['Device Mockup','Un iPhone en 3D sobre un escritorio, deslizando un feed de Reels con mis proyectos.'], en:['Device Mockup','A 3D iPhone on a desk, swiping through a Reels feed of my projects.']},
-    {k:'c', es:['Hype Reel','Montaje a ritmo de 125 BPM: tipografía que cambia en cada golpe, muro de miniaturas y cortes rápidos.'], en:['Hype Reel','A 125 BPM montage: type that swaps on every beat, a thumbnail wall and fast cuts.']},
-    {k:'d', es:['Cursor Zoom','Un cursor dispara cada transición: notificaciones que se expanden, un render con cuenta regresiva y la entrega al cliente.'], en:['Cursor Zoom','A cursor drives every transition: expanding notifications, a countdown render and delivery to the client.']},
-    {k:'s', only:'v', es:['Showcase','Mi portafolio en 51 segundos: proyectos reales de restaurantes, construcción, apps, tecnología médica y finanzas en un solo reel vertical.'], en:['Showcase','My portfolio in 51 seconds: real projects for restaurants, construction, apps, medical tech and finance in one vertical reel.']}
+    {k:'a', es:['Motion graphics','Interfaces que se transforman: un timeline, un botón de export y un chat que cuentan la historia de una edición.'], en:['Motion graphics','Morphing interfaces: a timeline, an export button and a chat that tell the story of an edit.']},
+    {k:'b', es:['Promo de app','Un iPhone en 3D sobre un escritorio, deslizando un feed de Reels con mis proyectos.'], en:['App promo','A 3D iPhone on a desk, swiping through a Reels feed of my projects.']},
+    {k:'c', es:['Reel cinematográfico','Mi portafolio con estética de cine: fondo oscuro, acentos dorados y tipografía elegante.'], en:['Cinematic reel','My portfolio with a film look: dark background, gold accents and elegant type.']},
+    {k:'d', es:['Demo de producto','Un cursor dispara cada transición: notificaciones que se expanden, un render con cuenta regresiva y la entrega al cliente.'], en:['Product demo','A cursor drives every transition: expanding notifications, a countdown render and delivery to the client.']},
+    {k:'s', es:['Portafolio','Mi portafolio en 51 segundos: proyectos reales de restaurantes, construcción, apps, tecnología médica y finanzas.'], en:['Portfolio','My portfolio in 51 seconds: real projects for restaurants, construction, apps, medical tech and finance.']}
   ];
-  let cur = 'a', fmt = 'h';
+  let cur = 'a', fmt = 'v';
   const tabs = document.getElementById('tabs'), vid = document.getElementById('reelVid'), player = document.getElementById('player'), desc = document.getElementById('reelDesc');
-  tabs.innerHTML = reels.map(r => `<button class="tab" role="tab" type="button" data-k="${r.k}" aria-selected="${r.k===cur}">${r.es[0]}</button>`).join('');
+  tabs.innerHTML = reels.map(r => `<button class="tab" role="tab" type="button" data-k="${r.k}" aria-selected="${r.k===cur}">${L2(r.es[0], r.en[0])}</button>`).join('');
   const show = () => {
     const r = reels.find(x => x.k === cur), f = r.only || fmt;
     vid.src = `media/reel_${cur}_${f}.mp4`; vid.poster = `media/reel_${cur}_${f}.jpg`;
     player.className = 'player ' + f;
-    desc.innerHTML = `<h3>${r.es[0]}</h3><p class="muted">${L2(r.es[1], r.en[1])}</p>`;
+    desc.innerHTML = `<h3>${L2(r.es[0], r.en[0])}</h3><p class="muted">${L2(r.es[1], r.en[1])}</p>`;
     tabs.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.k === cur));
     document.getElementById('fmt-h').setAttribute('aria-pressed', f==='h');
     document.getElementById('fmt-v').setAttribute('aria-pressed', f==='v');
@@ -316,7 +316,6 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
   tabs.addEventListener('click', e => { const b = e.target.closest('.tab'); if (b) { cur = b.dataset.k; show(); } });
   document.getElementById('fmt-h').addEventListener('click', () => { fmt='h'; show(); });
   document.getElementById('fmt-v').addEventListener('click', () => { fmt='v'; show(); });
-  if (matchMedia('(max-width:600px)').matches) fmt = 'v';
   show();
 
   /* real projects */

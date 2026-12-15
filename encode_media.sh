@@ -13,8 +13,8 @@ enc "$S/Showcase_EstiloA/EstiloA_KineticUI_v2_SFX_Music.mp4" reel_a_v V 20
 enc "$S/Showcase_EstiloA_H/EstiloA_KineticUI_Horizontal_SFX_Music.mp4" reel_a_h H 20
 enc "$S/Showcase_EstiloB/EstiloB_DeviceMockup_v1_SFX_Music.mp4" reel_b_v V 20
 enc "$S/Showcase_EstiloB_H/EstiloB_DeviceMockup_Horizontal_SFX_Music.mp4" reel_b_h H 20
-enc "$S/Showcase_EstiloC/EstiloC_HypeReel_v1_SFX_Music.mp4" reel_c_v V 20
-enc "$S/Showcase_EstiloC_H/EstiloC_HypeReel_Horizontal_SFX_Music.mp4" reel_c_h H 20
+enc "$S/Showcase_Instagram/04_Cinematic_Vertical/Showcase_Cinematic_Vertical_Preview_con_SFX_Music.mp4" reel_c_v V 20
+enc "$S/Showcase_Instagram/04_Cinematic_Horizontal/Showcase_Cinematic_Horizontal_Preview_con_SFX_Music.mp4" reel_c_h H 20
 enc "$S/Showcase_EstiloD/EstiloD_CursorZoom_v1_SFX_Music.mp4" reel_d_v V 20
 enc "$S/Showcase_EstiloD_H/EstiloD_CursorZoom_Horizontal_SFX_Music.mp4" reel_d_h H 20
 enc "$S/56 Exotica Paellas - AI Borinquen/1 Promo_ExoticPaellas_v1.mp4" exotic_promo V
@@ -26,7 +26,8 @@ enc "$S/2 Why AI/2 Why AI_v2.mp4" why_ai V
 enc "$S/Ghawk_v2.mp4" hawkins H
 enc "$S/143 Ez Era/OK_EZEra_.mp4" ezera H
 enc "$S/125 Link Builder/LinkBuilder_edit.mp4" linkbuilder H
-enc "$S/Showcase_HF/renders/Showcase_v2_Music.mp4" reel_s_v V 20
+enc "$S/Showcase_Instagram/01_Original_Vertical/Showcase_Original_Vertical_Preview_con_SFX_Music.mp4" reel_s_v V 20
+enc "$S/Showcase_Instagram/01_Original_Horizontal/Showcase_Original_Horizontal_Preview_con_SFX_Music.mp4" reel_s_h H 20
 enc "$S/Presentacion_Alex/Presentacion_Alex_ES_horizontal.mp4" about_es H 22
 enc "$S/Presentacion_Alex/Presentacion_Alex_EN_horizontal.mp4" about_en H 22
 ffmpeg -v error -y -ss 2.1 -i "$O/about_en.mp4" -frames:v 1 -q:v 4 "$O/about_en.jpg"  # poster once the headline is complete

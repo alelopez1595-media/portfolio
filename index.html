@@ -108,6 +108,7 @@ nav .wrap{display:flex;align-items:center;gap:24px;height:52px;padding:0 max(5vw
 /* facts */
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:40px;margin-top:56px}
 .facts b{display:block;font-size:clamp(40px,5vw,56px);font-weight:700;letter-spacing:-.03em;line-height:1}
+.facts .nw{white-space:nowrap}
 .facts p{color:var(--mute);margin-top:10px;max-width:22em}
 /* services */
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
@@ -250,7 +251,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
     <div class="facts">
       <div><b>24–48 h</b><p lang="es">Primer corte listo en 24 a 48 horas.</p><p lang="en">First cut ready in 24 to 48 hours.</p></div>
       <div><b>2</b><p lang="es">Rondas de revisión incluidas en cada video.</p><p lang="en">Rounds of revisions included with every video.</p></div>
-      <div><b>9:16 · 16:9</b><p lang="es">Vertical u horizontal, en el formato que necesites.</p><p lang="en">Vertical or horizontal, in the format you need.</p></div>
+      <div><b><span class="nw">9:16 · 16:9 ·</span> <span class="nw">1:1 · 4:5</span></b><p lang="es">Domino todos los formatos de redes sociales; tú eliges el que necesitas.</p><p lang="en">I work in every social media format; you pick the one you need.</p></div>
       <div><b>ES · EN</b><p lang="es">Trabajo en español e inglés.</p><p lang="en">I work in Spanish and English.</p></div>
     </div>
   </div>
@@ -366,7 +367,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
   const plans = [
     {es:['Reel de prueba','Para conocernos.'], en:['Trial Reel','A first project together.'], p:'$35', u:{es:'',en:''}, f:{es:['1 video de hasta 60 s','Subtítulos animados','Música y efectos de sonido','Entrega en 24–48 h'],en:['1 video up to 60 s','Animated captions','Music and sound effects','24–48 hour delivery']}},
     {pick:1, es:['Pack mensual','Contenido constante, sin pensar en edición.'], en:['Monthly pack','Steady content without thinking about editing.'], from:{es:'Desde',en:'From'}, p:'$280', u:{es:'/mes',en:'/mo'}, note:{es:'El precio final depende de cuántos videos necesitas al mes y del nivel de edición. Te envío una cotización a tu medida.',en:'The final price depends on how many videos you need each month and the level of editing. I\'ll send you a custom quote.'}, cta:{es:'Cotizar mi pack',en:'Quote my pack'}, href:'https://wa.me/525585319710?text=' + encodeURIComponent('Hola Alejandro, me interesa cotizar un pack mensual de videos.'), f:{es:['Desde 8 Reels al mes, o los que necesites','Edición esencial o avanzada (motion graphics y efectos)','Hooks y guion de los primeros 3 s','Plantilla de marca coherente','2 revisiones por video'],en:['From 8 Reels a month, or as many as you need','Essential or advanced editing (motion graphics and effects)','Hooks and first-3-second script','Consistent brand template','2 revisions per video']}},
-    {es:['Anuncio o comercial','Para campañas y lanzamientos.'], en:['Ad or commercial','For campaigns and launches.'], p:'$120', u:{es:'',en:''}, f:{es:['1 anuncio, comercial o testimonial','3 variantes de hook para probar','Formatos 9:16, 4:5, 1:1 y 16:9','Motion graphics de producto'],en:['1 ad, commercial or testimonial','3 hook variants to test','9:16, 4:5, 1:1 and 16:9 formats','Product motion graphics']}}
+    {es:['Anuncio o comercial','Para campañas y lanzamientos.'], en:['Ad or commercial','For campaigns and launches.'], p:'$120', u:{es:'',en:''}, f:{es:['1 anuncio, comercial o testimonial','3 variantes de hook para probar','En el formato que elijas: 9:16, 16:9, 1:1 o 4:5','Motion graphics de producto'],en:['1 ad, commercial or testimonial','3 hook variants to test','In the format you choose: 9:16, 16:9, 1:1 or 4:5','Product motion graphics']}}
   ];
   const L = (o,k) => L2(o.es[k], o.en[k]);
   document.getElementById('plans').innerHTML = plans.map(p => `<article class="plan${p.pick?' pick':''}"><h3>${L(p,0)}</h3><p class="muted">${L(p,1)}</p>${p.from?`<span class="from">${L2(p.from.es,p.from.en)}</span>`:''}<div class="price">${p.p}<small>${L2(p.u.es,p.u.en)}</small> <small class="muted">USD</small></div>${p.note?`<p class="note muted">${L2(p.note.es,p.note.en)}</p>`:''}<ul>${p.f.es.map((x,i)=>`<li>${L2(x, p.f.en[i])}</li>`).join('')}</ul><a class="btn" href="${p.href||'#contacto'}"${p.href?' target="_blank" rel="noopener"':''}>${p.cta?L2(p.cta.es,p.cta.en):L2('Empezar','Start')}</a></article>`).join('');

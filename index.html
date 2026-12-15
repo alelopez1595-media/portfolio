@@ -248,9 +248,9 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
     <h2><span lang="es">Simple, de principio a fin.</span><span lang="en">Simple, start to finish.</span></h2>
     <div class="steps" id="steps"></div>
     <div class="facts">
-      <div><b>48 h</b><p lang="es">Primer corte listo en dos días hábiles.</p><p lang="en">First cut ready in two business days.</p></div>
+      <div><b>24–48 h</b><p lang="es">Primer corte listo en 24 a 48 horas.</p><p lang="en">First cut ready in 24 to 48 hours.</p></div>
       <div><b>2</b><p lang="es">Rondas de revisión incluidas en cada video.</p><p lang="en">Rounds of revisions included with every video.</p></div>
-      <div><b>9:16 · 16:9</b><p lang="es">Listo para Reels, TikTok, Shorts, YouTube y anuncios.</p><p lang="en">Ready for Reels, TikTok, Shorts, YouTube and ads.</p></div>
+      <div><b>9:16 · 16:9</b><p lang="es">Vertical u horizontal, en el formato que necesites.</p><p lang="en">Vertical or horizontal, in the format you need.</p></div>
       <div><b>ES · EN</b><p lang="es">Trabajo en español e inglés.</p><p lang="en">I work in Spanish and English.</p></div>
     </div>
   </div>
@@ -364,7 +364,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
 
   /* plans */
   const plans = [
-    {es:['Reel de prueba','Para conocernos.'], en:['Trial Reel','A first project together.'], p:'$35', u:{es:'',en:''}, f:{es:['1 video de hasta 60 s','Subtítulos animados','Música y efectos de sonido','Entrega en 48 h'],en:['1 video up to 60 s','Animated captions','Music and sound effects','48-hour delivery']}},
+    {es:['Reel de prueba','Para conocernos.'], en:['Trial Reel','A first project together.'], p:'$35', u:{es:'',en:''}, f:{es:['1 video de hasta 60 s','Subtítulos animados','Música y efectos de sonido','Entrega en 24–48 h'],en:['1 video up to 60 s','Animated captions','Music and sound effects','24–48 hour delivery']}},
     {pick:1, es:['Pack mensual','Contenido constante, sin pensar en edición.'], en:['Monthly pack','Steady content without thinking about editing.'], from:{es:'Desde',en:'From'}, p:'$280', u:{es:'/mes',en:'/mo'}, note:{es:'El precio final depende de cuántos videos necesitas al mes y del nivel de edición. Te envío una cotización a tu medida.',en:'The final price depends on how many videos you need each month and the level of editing. I\'ll send you a custom quote.'}, cta:{es:'Cotizar mi pack',en:'Quote my pack'}, href:'https://wa.me/525585319710?text=' + encodeURIComponent('Hola Alejandro, me interesa cotizar un pack mensual de videos.'), f:{es:['Desde 8 Reels al mes, o los que necesites','Edición esencial o avanzada (motion graphics y efectos)','Hooks y guion de los primeros 3 s','Plantilla de marca coherente','2 revisiones por video'],en:['From 8 Reels a month, or as many as you need','Essential or advanced editing (motion graphics and effects)','Hooks and first-3-second script','Consistent brand template','2 revisions per video']}},
     {es:['Anuncio o comercial','Para campañas y lanzamientos.'], en:['Ad or commercial','For campaigns and launches.'], p:'$120', u:{es:'',en:''}, f:{es:['1 anuncio, comercial o testimonial','3 variantes de hook para probar','Formatos 9:16, 4:5, 1:1 y 16:9','Motion graphics de producto'],en:['1 ad, commercial or testimonial','3 hook variants to test','9:16, 4:5, 1:1 and 16:9 formats','Product motion graphics']}}
   ];
@@ -373,9 +373,9 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
 
   const steps = [
     {es:['Brief','Me cuentas tu objetivo y me compartes tus clips en una carpeta.'], en:['Brief','Tell me your goal and share your clips in a folder.']},
-    {es:['Primer corte','En 48 horas recibes la primera versión con hook, ritmo y subtítulos.'], en:['First cut','Within 48 hours you get version one with hook, pacing and captions.']},
+    {es:['Primer corte','En 24 a 48 horas recibes la primera versión con hook, ritmo y subtítulos.'], en:['First cut','Within 24 to 48 hours you get version one with hook, pacing and captions.']},
     {es:['Revisiones','Ajustamos lo que quieras en dos rondas incluidas.'], en:['Revisions','We adjust anything you want in two included rounds.']},
-    {es:['Entrega','Recibes los archivos listos para publicar en cada red.'], en:['Delivery','You get files ready to post on every platform.']}
+    {es:['Entrega','Recibes tu video final en alta calidad, listo para publicar.'], en:['Delivery','You get your final video in high quality, ready to post.']}
   ];
   document.getElementById('steps').innerHTML = steps.map((s,i) => `<div><b>${L2('Paso '+(i+1),'Step '+(i+1))}</b><h3>${L(s,0)}</h3><p>${L(s,1)}</p></div>`).join('');
 

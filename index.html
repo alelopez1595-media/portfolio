@@ -133,6 +133,9 @@ nav .wrap{display:flex;align-items:center;gap:24px;height:52px;padding:0 max(5vw
 .contact-lines a{text-decoration:none}.contact-lines a:hover{color:var(--ink)}
 footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .credits{flex-basis:100%;font-size:12px;line-height:1.6;margin:0}
+footer .credits a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.fmt button:disabled{opacity:.35;cursor:not-allowed}
 /* lightbox */
 dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:92vh;overflow:visible}
 dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(8px)}
@@ -192,7 +195,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
 <section class="band" id="showreels">
   <div class="wrap center">
     <h2><span lang="es">Un estilo para cada marca.</span><span lang="en">A style for every brand.</span></h2>
-    <p class="lead" style="margin-top:14px"><span lang="es">Cuatro showreels, cuatro lenguajes visuales. Todos editados y animados por mí, en vertical y horizontal.</span><span lang="en">Four showreels, four visual languages. All edited and animated by me, in vertical and horizontal.</span></p>
+    <p class="lead" style="margin-top:14px"><span lang="es">Cuatro estilos de showreel, en vertical y horizontal, y un showcase completo de mis proyectos. Todos editados y animados por mí.</span><span lang="en">Four showreel styles, in vertical and horizontal, plus a full showcase of my projects. All edited and animated by me.</span></p>
     <div class="tabs" role="tablist" id="tabs"></div>
     <div class="fmt" role="group" aria-label="Formato">
       <button type="button" id="fmt-h" aria-pressed="true">16:9</button>
@@ -253,7 +256,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
 
 <section class="band panel" id="sobre-mi">
   <div class="wrap about">
-    <video class="grow" src="media/reel_c_h.mp4" poster="media/reel_c_h.jpg" controls playsinline preload="none" aria-label="Hype reel de Alejandro López"></video>
+    <video class="grow" id="aboutVid" src="media/about_es.mp4" poster="media/about_es.jpg" controls playsinline preload="none" aria-label="Presentación de Alejandro López"></video>
     <div>
       <h2><span lang="es">Hola, soy Alejandro.</span><span lang="en">Hi, I'm Alejandro.</span></h2>
       <p class="lead" style="margin-top:18px"><span lang="es">Soy editor de video especializado en contenido corto, anuncios y motion graphics.</span><span lang="en">I'm a video editor focused on short-form content, ads and motion graphics.</span></p>
@@ -278,6 +281,7 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
   <div class="wrap">
     <span>© 2026 Alejandro López</span>
     <span lang="es">Edición de video · Reels · Anuncios · Motion graphics</span><span lang="en">Video editing · Reels · Ads · Motion graphics</span>
+    <p class="credits"><span lang="es">Música de los showreels</span><span lang="en">Showreel music</span> (<a href="https://freesound.org" target="_blank" rel="noopener">freesound.org</a>): <a href="https://freesound.org/people/Migfus20/sounds/567884" target="_blank" rel="noopener">“Epic Trap Loop”</a> <span lang="es">y</span><span lang="en">and</span> <a href="https://freesound.org/people/Migfus20/sounds/560738" target="_blank" rel="noopener">“Teaser Background Music”</a> – Migfus20 · <a href="https://freesound.org/people/YipYep/sounds/540388" target="_blank" rel="noopener">“Guitar &amp; Flute Trap Loop”</a> – YipYep · <a href="https://freesound.org/people/Johnnie_Holiday/sounds/704714" target="_blank" rel="noopener">“Drift Phonk Beat”</a> – Johnnie_Holiday · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. <a href="https://freesound.org/people/Infinita08/sounds/482012" target="_blank" rel="noopener">“hype”</a> – Infinita08 · CC0.</p>
   </div>
 </footer>
 
@@ -296,19 +300,21 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
     {k:'a', es:['Kinetic UI','Interfaces que se transforman: un timeline, un botón de export y un chat que cuentan la historia de una edición.'], en:['Kinetic UI','Morphing interfaces: a timeline, an export button and a chat that tell the story of an edit.']},
     {k:'b', es:['Device Mockup','Un iPhone en 3D sobre un escritorio, deslizando un feed de Reels con mis proyectos.'], en:['Device Mockup','A 3D iPhone on a desk, swiping through a Reels feed of my projects.']},
     {k:'c', es:['Hype Reel','Montaje a ritmo de 125 BPM: tipografía que cambia en cada golpe, muro de miniaturas y cortes rápidos.'], en:['Hype Reel','A 125 BPM montage: type that swaps on every beat, a thumbnail wall and fast cuts.']},
-    {k:'d', es:['Cursor Zoom','Un cursor dispara cada transición: notificaciones que se expanden, un render con cuenta regresiva y la entrega al cliente.'], en:['Cursor Zoom','A cursor drives every transition: expanding notifications, a countdown render and delivery to the client.']}
+    {k:'d', es:['Cursor Zoom','Un cursor dispara cada transición: notificaciones que se expanden, un render con cuenta regresiva y la entrega al cliente.'], en:['Cursor Zoom','A cursor drives every transition: expanding notifications, a countdown render and delivery to the client.']},
+    {k:'s', only:'v', es:['Showcase','Mi portafolio en 51 segundos: proyectos reales de restaurantes, construcción, apps, tecnología médica y finanzas en un solo reel vertical.'], en:['Showcase','My portfolio in 51 seconds: real projects for restaurants, construction, apps, medical tech and finance in one vertical reel.']}
   ];
   let cur = 'a', fmt = 'h';
   const tabs = document.getElementById('tabs'), vid = document.getElementById('reelVid'), player = document.getElementById('player'), desc = document.getElementById('reelDesc');
   tabs.innerHTML = reels.map(r => `<button class="tab" role="tab" type="button" data-k="${r.k}" aria-selected="${r.k===cur}">${r.es[0]}</button>`).join('');
   const show = () => {
-    const r = reels.find(x => x.k === cur);
-    vid.src = `media/reel_${cur}_${fmt}.mp4`; vid.poster = `media/reel_${cur}_${fmt}.jpg`;
-    player.className = 'player ' + fmt;
+    const r = reels.find(x => x.k === cur), f = r.only || fmt;
+    vid.src = `media/reel_${cur}_${f}.mp4`; vid.poster = `media/reel_${cur}_${f}.jpg`;
+    player.className = 'player ' + f;
     desc.innerHTML = `<h3>${r.es[0]}</h3><p class="muted">${L2(r.es[1], r.en[1])}</p>`;
     tabs.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.k === cur));
-    document.getElementById('fmt-h').setAttribute('aria-pressed', fmt==='h');
-    document.getElementById('fmt-v').setAttribute('aria-pressed', fmt==='v');
+    document.getElementById('fmt-h').setAttribute('aria-pressed', f==='h');
+    document.getElementById('fmt-v').setAttribute('aria-pressed', f==='v');
+    document.getElementById('fmt-h').disabled = r.only === 'v';
     if (inView) vid.play().catch(()=>{});
   };
   let inView = false;
@@ -378,6 +384,9 @@ dialog .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-
     document.getElementById('lang-es').setAttribute('aria-pressed', l==='es');
     document.getElementById('lang-en').setAttribute('aria-pressed', l==='en');
     try { localStorage.setItem('lang', l); } catch (e) {}
+    const av = document.getElementById('aboutVid');
+    if (!av.src.endsWith(`about_${l}.mp4`)) { av.pause(); av.src = `media/about_${l}.mp4`; av.poster = `media/about_${l}.jpg`; }
+    av.setAttribute('aria-label', l === 'en' ? 'Alejandro López introduction' : 'Presentación de Alejandro López');
   };
   document.getElementById('lang-es').addEventListener('click', () => setLang('es'));
   document.getElementById('lang-en').addEventListener('click', () => setLang('en'));

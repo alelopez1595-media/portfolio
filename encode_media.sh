@@ -26,5 +26,9 @@ enc "$S/2 Why AI/2 Why AI_v2.mp4" why_ai V
 enc "$S/Ghawk_v2.mp4" hawkins H
 enc "$S/143 Ez Era/OK_EZEra_.mp4" ezera H
 enc "$S/125 Link Builder/LinkBuilder_edit.mp4" linkbuilder H
+enc "$S/Showcase_HF/renders/Showcase_v2_Music.mp4" reel_s_v V 20
+enc "$S/Presentacion_Alex/Presentacion_Alex_ES_horizontal.mp4" about_es H 22
+enc "$S/Presentacion_Alex/Presentacion_Alex_EN_horizontal.mp4" about_en H 22
+ffmpeg -v error -y -ss 2.1 -i "$O/about_en.mp4" -frames:v 1 -q:v 4 "$O/about_en.jpg"  # poster once the headline is complete
 rm -f "$O"/._*
 du -sh "$O"
